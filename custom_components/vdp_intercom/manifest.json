@@ -1,0 +1,21 @@
+{
+  "domain": "vdp_intercom",
+  "name": "VDP Connect Intercom",
+  "codeowners": [
+    "@binyae"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "ffmpeg",
+    "frontend",
+    "go2rtc",
+    "http",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/binyae/vdp-connect-intercom-homeassistant",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/binyae/vdp-connect-intercom-homeassistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

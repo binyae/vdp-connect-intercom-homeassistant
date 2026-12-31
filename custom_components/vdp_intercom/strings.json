@@ -1,0 +1,158 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "VDP Connect intercom",
+        "description": "Home Assistant will take the place of the vendor cloud. After setup, point the intercom at this host (see the README).",
+        "data": {
+          "host": "Intercom IP address",
+          "local_ip": "This Home Assistant host's LAN IP",
+          "device_account": "Intercom SIP account (64…)",
+          "phone_account": "Phone/divert SIP account (6e…)",
+          "mon_code": "Monitor code (e.g. 0x34)",
+          "device_sip_port": "SIP port of the intercom (5069, on some units 5068)"
+        }
+      }
+    },
+    "error": {
+      "port_in_use": "UDP 5068 or TCP 8850 is already in use on this host."
+    },
+    "abort": {
+      "already_configured": "This intercom is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Intercom options",
+        "data": {
+          "mon_code": "Monitor code",
+          "idle_timeout": "End call after idle (seconds)",
+          "auto_answer": "Auto-answer when the entrance rings (enables video/unlock during the ring)",
+          "relay_count": "Number of door relays",
+          "sip_port": "SIP port of Home Assistant",
+          "proxy_port": "Media proxy port",
+          "audio_port": "Audio RTP port",
+          "video_port": "Video RTP port",
+          "ring_poll": "Ring detection via call log (works without divert)",
+          "ring_poll_interval": "Ring poll interval (seconds)",
+          "device_sip_port": "SIP port of the intercom (5069, on some units 5068)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "open_door": {
+        "name": "Open door"
+      },
+      "open_door_2": {
+        "name": "Open door 2"
+      },
+      "light": {
+        "name": "Light"
+      },
+      "hangup": {
+        "name": "Hang up"
+      },
+      "reboot": {
+        "name": "Reboot"
+      },
+      "point_to_ha": {
+        "name": "Point intercom at Home Assistant"
+      },
+      "restore_cloud": {
+        "name": "Restore vendor cloud"
+      }
+    },
+    "camera": {
+      "camera": {
+        "name": "Camera"
+      }
+    },
+    "binary_sensor": {
+      "ring": {
+        "name": "Ringing"
+      },
+      "call_active": {
+        "name": "Call"
+      },
+      "registered": {
+        "name": "Connected"
+      },
+      "reboot_required": {
+        "name": "Reboot required"
+      }
+    },
+    "event": {
+      "doorbell": {
+        "name": "Doorbell"
+      }
+    },
+    "sensor": {
+      "session_state": {
+        "name": "Session"
+      },
+      "last_ring": {
+        "name": "Last ring"
+      }
+    },
+    "number": {
+      "unlock_time": {
+        "name": "Unlock time"
+      },
+      "unlock2_time": {
+        "name": "Unlock 2 time"
+      },
+      "monitor_time_limit": {
+        "name": "Monitor time limit"
+      },
+      "divert_time": {
+        "name": "Divert delay"
+      },
+      "day_call_volume": {
+        "name": "Day call volume"
+      },
+      "night_call_volume": {
+        "name": "Night call volume"
+      },
+      "talk_volume": {
+        "name": "Talk volume"
+      },
+      "mic_volume": {
+        "name": "Microphone volume"
+      },
+      "speaker_volume": {
+        "name": "Speaker volume"
+      },
+      "doorbell_tune": {
+        "name": "Doorbell tune"
+      },
+      "call_tune_time": {
+        "name": "Ring duration"
+      },
+      "auto_unlock_start": {
+        "name": "Auto unlock start hour"
+      },
+      "auto_unlock_end": {
+        "name": "Auto unlock end hour"
+      },
+      "talk_back_volume": {
+        "name": "Talk-back volume"
+      }
+    },
+    "switch": {
+      "auto_unlock": {
+        "name": "Auto unlock"
+      },
+      "auto_close_after_unlock": {
+        "name": "Auto close after unlock"
+      }
+    },
+    "select": {
+      "call_mode": {
+        "name": "Call mode"
+      }
+    }
+  }
+}
